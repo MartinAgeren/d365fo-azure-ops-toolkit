@@ -1,0 +1,13 @@
+{
+  "environment": "UAT",
+  "tenantId": "b54d1591-7d75-4215-8260-5a0d9763578e",
+  "subscriptionId": "7f2acdbb-ea66-40a9-8a4e-0025f5d31995",
+  "resourceGroupName": "rg-axsalesstreamer-uat-westeur",
+  "functionAppName": "fa-axstream-uat",
+  "expectedHostName": "fa-axstream-uat.azurewebsites.net",
+  "settingName": "WEBSITE_RUN_FROM_PACKAGE",
+  "expectedSettings": {
+    "WEBSITE_RUN_FROM_PACKAGE": "1",
+    "FUNCTIONS_WORKER_RUNTIME": "python"
+  }
+}

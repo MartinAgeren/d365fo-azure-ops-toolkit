@@ -1,0 +1,13 @@
+{
+  "environment": "TEST",
+  "tenantId": "b54d1591-7d75-4215-8260-5a0d9763578e",
+  "subscriptionId": "59b84b84-1b18-4011-8dde-6b2090957c81",
+  "resourceGroupName": "rg-axsalesstreamer-test-westeur",
+  "functionAppName": "fa-axstream-test",
+  "expectedHostName": "fa-axstream-test.azurewebsites.net",
+  "settingName": "WEBSITE_RUN_FROM_PACKAGE",
+  "expectedSettings": {
+    "WEBSITE_RUN_FROM_PACKAGE": "1",
+    "FUNCTIONS_WORKER_RUNTIME": "python"
+  }
+}
